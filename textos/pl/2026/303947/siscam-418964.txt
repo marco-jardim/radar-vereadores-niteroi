@@ -1,0 +1,41 @@
+PROJETO DE LEI Nº ___/2026
+
+Dispõe sobre a transparência ativa na divulgação dos laudos de potabilidade da água, institui o Protocolo Municipal de Alerta Sanitário Hídrico e estabelece deveres de informação imediata aos usuários dos serviços de abastecimento de água no âmbito do Município de Niterói, e dá outras providências.
+
+Art. 1º Esta Lei estabelece normas suplementares de proteção à saúde pública, defesa do consumidor e transparência ativa aplicáveis à prestação do serviço público de abastecimento de água potável no âmbito do Município de Niterói, sem prejuízo das normas federais e estaduais vigentes sobre vigilância e controle da qualidade da água para consumo humano.
+
+Art. 2º A concessionária responsável pelo serviço de abastecimento de água no Município de Niterói fica obrigada a manter, em sítio eletrônico oficial de acesso público, gratuito e sem exigência de cadastro prévio, portal de transparência ativa contendo os resultados atualizados das análises físico-químicas e microbiológicas da água distribuída à população.
+§ 1º As informações previstas no caput deverão ser apresentadas de forma segmentada por bairro ou setor de abastecimento, contendo, no mínimo:
+I – data e local da coleta;
+II – parâmetros analisados, valores aferidos e limites máximos permitidos pela legislação sanitária vigente;
+III – histórico comparativo dos últimos 12 (doze) meses;
+IV – resumo explicativo em linguagem clara, objetiva e acessível ao cidadão, indicando de modo expresso a conformidade ou eventual desconformidade das amostras.
+§ 2º O acesso ao portal referido no caput deverá ser disponibilizado por meio de atalho destacado na página inicial da concessionária e mediante código de resposta rápida (QR Code) impresso nas faturas mensais de consumo.
+Art. 3º Fica instituído o Protocolo Municipal de Alerta Sanitário Hídrico, a ser acionado sempre que constatada qualquer ocorrência capaz de comprometer a potabilidade, a segurança sanitária ou a regularidade físico-química e microbiológica da água fornecida aos usuários no Município de Niterói.
+Parágrafo único. Consideram-se ocorrências sujeitas ao acionamento imediato do protocolo de que trata este artigo:
+I – resultado laboratorial ou medição operacional que indique alteração relevante ou parâmetro fora dos padrões de potabilidade estabelecidos pelas autoridades sanitárias;
+II – manutenções corretivas ou emergenciais, despressurizações, rompimentos ou intervenções na rede de captação, adução, tratamento ou distribuição que possam ocasionar turbidez, alteração organoléptica ou risco de contaminação;
+III – notificação expedida pelos órgãos municipais de saúde ou vigilância sanitária apontando elevação atípica de atendimentos por quadros gastrointestinais agudos ou doenças de veiculação hídrica em determinada região do Município.
+Art. 4º Ocorrendo qualquer das hipóteses previstas no parágrafo único do art. 3º, a concessionária deverá, no prazo máximo de 24 (vinte e quatro) horas contadas da constatação do evento ou do recebimento da notificação oficial:
+I – comunicar formalmente o Poder Executivo Municipal, os órgãos municipais de vigilância sanitária e a Câmara Municipal de Niterói;
+II – divulgar alerta sanitário público, em destaque nos seus canais digitais oficiais e por meio de comunicados dirigidos aos moradores da área afetada, informando:
+a) os bairros ou logradouros abrangidos pela ocorrência;
+b) a natureza técnica do problema identificado em linguagem compreensível ao usuário;
+c) as recomendações sanitárias preventivas aplicáveis ao consumo doméstico da água, em alinhamento com as orientações da autoridade municipal de saúde;
+d) o prazo estimado para conclusão das medidas corretivas e normalização integral do abastecimento.
+Art. 5º Encerrada a ocorrência prevista no art. 3º, a concessionária deverá publicar, no prazo de até 5 (cinco) dias úteis, relatório técnico conclusivo contendo as causas apuradas, as medidas corretivas executadas e os novos laudos laboratoriais comprobatórios do restabelecimento integral dos padrões de potabilidade.
+Art. 6º O Poder Executivo Municipal poderá integrar os dados públicos disponibilizados na forma desta Lei aos sistemas municipais de vigilância epidemiológica e sanitária, visando ao monitoramento preventivo de surtos de doenças de veiculação hídrica e ao cruzamento territorial entre ocorrências na rede de abastecimento e atendimentos na rede de saúde.
+Art. 7º A concessionária encaminhará semestralmente à Câmara Municipal de Niterói e ao Poder Executivo Municipal relatório consolidado de conformidade da qualidade da água distribuída no Município, discriminando as ocorrências registradas no período, os tempos de resposta adotados e as ações preventivas implementadas.
+Art. 8º O descumprimento das obrigações de informação e transparência previstas nesta Lei sujeitará a infratora às sanções administrativas previstas na legislação municipal e no Código de Defesa do Consumidor, sem prejuízo das penalidades contratuais aplicáveis pelo Poder Concedente e da responsabilização civil e sanitária cabível.
+Art. 9º O Poder Executivo Municipal regulamentará esta Lei no que couber.
+Art. 10. Esta Lei entra em vigor na data de sua publicação.
+Niterói, 24 de novembro de 2026.
+
+Leandro Portugal
+
+JUSTIFICATIVA
+O presente Projeto de Lei tem por finalidade instituir mecanismos permanentes de transparência ativa, resposta rápida e proteção sanitária aos consumidores no âmbito do abastecimento de água potável no Município de Niterói.
+Recentemente, diversos bairros do Município registraram recorrentes relatos de moradores acometidos por quadros clínicos agudos de infecção gastrointestinal e disenteria após o consumo de água distribuída na cidade, situação que ensejou inclusive a apresentação da Indicação Legislativa nº 05978/2026 e demandou busca por atendimento médico e hospitalar por parte da população atingida. Embora o controle técnico da potabilidade da água já seja regido por normas sanitárias nacionais, a experiência prática evidencia que a mera existência de obrigação regulatória genérica não basta quando o cidadão não dispõe de acesso fácil, compreensível e tempestivo às informações sobre a qualidade da água que chega à sua residência, tampouco recebe alertas imediatos diante de oscilações no tratamento, manutenções emergenciais na rede ou suspeitas de contaminação.
+Nesse contexto, o projeto atua estritamente dentro da competência legislativa suplementar do Município em matéria de interesse local, proteção e defesa da saúde pública e tutela dos direitos básicos do consumidor à informação adequada e clara sobre serviços essenciais (art. 30, incisos I e II, da Constituição Federal, e art. 6º, inciso III, da Lei Federal nº 8.078/1990), sem criar despesas obrigatórias ou interferir na organização administrativa interna do Poder Executivo.
+Ao instituir o portal de transparência ativa por bairro, o Protocolo Municipal de Alerta Sanitário Hídrico com prazo máximo de 24 horas para comunicação e a publicação de laudos conclusivos após cada intercorrência, a proposição fortalece o controle social, previne agravos à saúde coletiva e assegura maior segurança sanitária aos moradores de Niterói.
+Diante do exposto, submeto a presente proposição à apreciação dos nobres pares, contando com o apoio necessário para sua aprovação.

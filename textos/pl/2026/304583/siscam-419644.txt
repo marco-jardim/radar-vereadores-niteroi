@@ -1,0 +1,98 @@
+PROJETO DE LEI Nº          /2026
+EMENTA:
+ACRESCENTA O ART. 7º-A À LEI MUNICIPAL Nº 3.084, DE 21 DE MAIO DE 2014, PARA ESTABELECER A OBRIGATORIEDADE DE DIVULGAÇÃO DETALHADA DAS RECEITAS, DESPESAS E DESTINAÇÃO DOS RECURSOS PROVENIENTES DOS ROYALTIES E DA PARTICIPAÇÃO ESPECIAL DECORRENTES DA EXPLORAÇÃO DE PETRÓLEO E GÁS NATURAL NO MUNICÍPIO DE NITERÓI.
+Autor: Vereador Douglas Gomes
+A CÂMARA MUNICIPAL DE NITERÓI RESOLVE:
+Art. 1º – A Lei Municipal nº 3.084, de 21 de maio de 2014, passa a vigorar acrescida do seguinte art. 7º-A:
+“Art. 7º-A. Sem prejuízo das demais obrigações legais de publicidade e transparência, o Poder Executivo disponibilizará, em seção específica, de fácil localização e acesso público no Portal da Transparência do Município, informações detalhadas sobre as receitas provenientes dos royalties e da participação especial decorrentes da exploração de petróleo e gás natural, bem como sobre sua destinação e efetiva aplicação.
+§ 1º Deverão ser disponibilizadas, no mínimo, as seguintes informações:
+I – os valores arrecadados mensal e anualmente, discriminados entre royalties e participação especial, com indicação da competência e da data de ingresso dos recursos nos cofres municipais;
+II – as despesas custeadas, integral ou parcialmente, com esses recursos, contendo:
+a) identificação do órgão ou entidade responsável pela execução da despesa;
+b) descrição do objeto da despesa;
+c) identificação do beneficiário ou credor, observadas as hipóteses legais de proteção de dados pessoais;
+d) número do processo administrativo e do respectivo instrumento contratual;
+e) código e descrição da fonte de recursos utilizada;
+f) valores empenhados, liquidados e efetivamente pagos;
+g) datas dos respectivos pagamentos;
+h) acesso aos contratos, termos aditivos, notas de empenho e demais instrumentos relacionados à despesa, admitida a remissão aos sistemas oficiais em que já estejam publicados.
+III – os valores transferidos ou repassados a fundos municipais, autarquias, fundações, empresas públicas, organizações da sociedade civil e demais entidades públicas ou privadas, com identificação do destinatário, objeto, instrumento jurídico, valor e destinação final dos recursos, conforme os registros de prestação de contas;
+IV – as informações relativas ao Fundo de Equalização da Receita – FER, previsto no art. 149-A da Lei Orgânica do Município, contendo:
+a) valores dos aportes realizados;
+b) rendimentos financeiros;
+c) valores resgatados ou retirados;
+d) saldo atualizado do Fundo;
+e) fundamento legal e justificativa administrativa de cada retirada ou resgate;
+f) identificação da finalidade declarada e da efetiva destinação dos recursos retirados;
+g) identificação dos programas, projetos, obras, contratos e despesas custeados com recursos provenientes do Fundo, quando identificáveis nos registros de execução orçamentária e financeira.
+V – os valores destinados a cada função de governo, especialmente saúde, educação, assistência social, segurança pública, infraestrutura, cultura, esporte e lazer;
+VI – a identificação das parcelas sujeitas às vinculações estabelecidas pela Lei Federal nº 12.858, de 9 de setembro de 2013, bem como os respectivos valores aplicados em saúde e educação;
+VII – os valores utilizados para pagamentos indenizatórios, reconhecimentos de dívida, termos de ajuste de contas e instrumentos congêneres, com indicação dos respectivos processos administrativos e fundamentos legais;
+VIII – o histórico anual de arrecadação, aplicação e destinação dos recursos provenientes dos royalties e da participação especial.
+§ 2º As despesas com shows, espetáculos, festas, festivais, eventos comemorativos, esportivos, culturais ou de entretenimento, custeadas total ou parcialmente com recursos provenientes dos royalties ou da participação especial, deverão ser agrupadas individualmente por evento, com a divulgação das seguintes informações:
+I – identificação, data e local de realização do evento;
+II – custo total do evento;
+III – valores custeados com royalties, participação especial e demais fontes de recursos públicos, discriminadamente;
+IV – valores destinados a cachês artísticos;
+V – valores destinados à contratação de estruturas, palcos, iluminação, sonorização, segurança, produção, publicidade e divulgação;
+VI – identificação das empresas, artistas, produtores e demais prestadores de serviços contratados;
+VII – modalidade de contratação utilizada, inclusive nos casos de dispensa ou inexigibilidade de licitação;
+VIII – identificação dos contratos, processos administrativos, patrocínios e repasses financeiros relacionados ao evento.
+§ 3º Os extratos de contratação ou de empenho publicados no Diário Oficial do Município, quando relativos às despesas previstas no § 2º, deverão identificar o evento correspondente, as fontes de recursos utilizadas e os respectivos valores.
+§ 4º As informações disponibilizadas deverão permitir a consulta por exercício financeiro, período, órgão, entidade, credor, fonte de recursos, contrato, objeto da despesa e evento, quando aplicável.
+§ 5º As informações serão atualizadas, no mínimo, mensalmente, com indicação expressa da data da última atualização, sem prejuízo dos prazos de divulgação estabelecidos pela legislação federal.
+§ 6º Os dados deverão ser disponibilizados em formato aberto, estruturado e legível por máquina, preferencialmente em CSV ou JSON, permitindo sua consulta, extração, comparação e utilização para fins de controle social e fiscalização.
+§ 7º A divulgação das informações deverá observar metodologia que evite a dupla contabilização de receitas, transferências, resgates e despesas.
+§ 8º O cumprimento das disposições deste artigo utilizará, preferencialmente, os sistemas de informação, registros contábeis e ferramentas de transparência já existentes na Administração Pública Municipal, respeitada a autonomia administrativa do Poder Executivo quanto à definição dos meios técnicos de implementação.”
+Art. 2º – A disponibilização das informações previstas nesta Lei observará os seguintes prazos, contados da data de sua publicação:
+I – 90 (noventa) dias para as informações relativas à arrecadação, movimentação do Fundo de Equalização da Receita e destinação dos recursos por função de governo;
+II – 180 (cento e oitenta) dias para as demais informações relativas ao exercício corrente e ao exercício imediatamente anterior;
+III – 360 (trezentos e sessenta) dias para disponibilização das informações históricas referentes aos demais exercícios, de modo a abranger, no mínimo, os cinco exercícios financeiros anteriores ao exercício corrente, observada a disponibilidade dos registros administrativos e contábeis.
+Art. 3º – Esta Lei entra em vigor na data de sua publicação.
+JUSTIFICATIVA
+I – Da necessidade de transparência na aplicação dos royalties
+O presente Projeto de Lei tem como finalidade assegurar à população de Niterói o pleno acesso às informações relacionadas à arrecadação e à aplicação dos recursos provenientes dos royalties e da participação especial decorrentes da exploração de petróleo e gás natural.
+Esses recursos representam parcela expressiva das receitas municipais e constituem importante patrimônio financeiro da sociedade niteroiense.
+Por decorrerem da exploração de recursos naturais não renováveis, sua utilização exige responsabilidade fiscal, planejamento, publicidade e permanente fiscalização, de modo a assegurar que sejam empregados em benefício da população, tanto da geração atual quanto das futuras gerações.
+Embora o Município disponibilize informações sobre receitas, contratos e despesas públicas, a dispersão desses dados entre diferentes sistemas, publicações oficiais e registros administrativos dificulta a identificação da efetiva destinação dos recursos provenientes do petróleo.
+Atualmente, para identificar quanto determinada obra, contratação ou evento custou aos cofres públicos e qual parcela foi financiada com royalties, o cidadão precisa consultar diferentes documentos e realizar cruzamentos de informações que dificultam o exercício do controle social.
+A presente proposição pretende superar essa dificuldade, reunindo, em uma única seção do Portal da Transparência, informações que permitam acompanhar os recursos desde seu ingresso nos cofres municipais até sua destinação final.
+II – Da transparência do Fundo de Equalização da Receita – FER
+Especial atenção deve ser conferida à movimentação dos recursos do Fundo de Equalização da Receita – FER, instrumento instituído com a finalidade de contribuir para a estabilidade financeira do Município.
+Diante da relevância dos valores acumulados no Fundo e das discussões legislativas envolvendo a utilização de seus recursos, mostra-se indispensável assegurar ampla publicidade não apenas aos valores depositados e resgatados, mas também às justificativas legais e administrativas das retiradas e à efetiva destinação dos recursos.
+Não basta que a população tenha conhecimento do montante retirado do Fundo. É necessário que possa identificar quais obras, contratos, programas e despesas foram custeados com esses valores.
+A transparência pretendida não interfere nas decisões administrativas relativas à utilização dos recursos, mas assegura que tais decisões possam ser devidamente acompanhadas e fiscalizadas.
+III – Da transparência dos gastos com eventos e contratações públicas
+Outro aspecto relevante da presente proposição consiste na divulgação individualizada das despesas realizadas com shows, festas, festivais, eventos culturais, esportivos e de entretenimento.
+Frequentemente, os gastos relacionados a um mesmo evento são distribuídos entre diferentes contratos, órgãos, entidades e processos administrativos, dificultando a compreensão do custo efetivamente suportado pelo Município.
+A divulgação isolada do cachê artístico, por exemplo, não permite conhecer o custo integral de um evento que também envolva despesas com estrutura, produção, publicidade, segurança, iluminação e sonorização.
+A proposta estabelece, portanto, a consolidação dessas informações, permitindo que a população identifique o custo total de cada evento e a parcela custeada com recursos provenientes dos royalties.
+Igualmente relevante é a divulgação dos pagamentos indenizatórios, reconhecimentos de dívida e termos de ajuste de contas custeados com tais recursos, considerando a necessidade de fiscalização dos fundamentos e circunstâncias que justificam sua utilização.
+IV – Da constitucionalidade e da competência legislativa municipal
+A presente proposição encontra fundamento nos arts. 5º, inciso XXXIII, 30, incisos I e II, 31 e 37, caput, da Constituição Federal, que asseguram o direito de acesso à informação, a competência legislativa municipal, a fiscalização do Município pelo Poder Legislativo e a observância do princípio da publicidade pela Administração Pública.
+Encontra respaldo, ainda, na Lei Federal nº 12.527/2011 – Lei de Acesso à Informação – especialmente em seu art. 8º, que estabelece o dever dos órgãos e entidades públicas de promover, independentemente de requerimento, a divulgação de informações de interesse coletivo ou geral.
+No mesmo sentido, os arts. 48 e 48-A da Lei Complementar Federal nº 101/2000 – Lei de Responsabilidade Fiscal – estabelecem mecanismos destinados a assegurar a transparência da gestão fiscal e da execução orçamentária e financeira.
+A matéria objeto deste Projeto de Lei insere-se, portanto, no âmbito da competência legislativa municipal e representa o aprimoramento de obrigações de transparência já previstas no ordenamento jurídico brasileiro.
+V – Da inexistência de vício de iniciativa e de interferência no Poder Executivo – jurisprudência do Supremo Tribunal Federal
+A iniciativa parlamentar para a apresentação de projetos de lei que estabeleçam obrigações de transparência e publicidade dos atos administrativos encontra sólido respaldo na jurisprudência do Supremo Tribunal Federal.
+No julgamento do Recurso Extraordinário com Agravo nº 878.911/RJ, Tema 917 da Repercussão Geral, de relatoria do Ministro Gilmar Mendes, o Supremo Tribunal Federal firmou entendimento de que a criação de despesas administrativas, por si só, não caracteriza usurpação da competência privativa do Chefe do Poder Executivo.
+Conforme a tese estabelecida, a reserva de iniciativa deve ser observada nas matérias relacionadas à estrutura administrativa, às atribuições dos órgãos públicos e ao regime jurídico dos servidores.
+Em precedente ainda mais específico, o Supremo Tribunal Federal, no julgamento do RE nº 613.481 AgR/RJ, de relatoria do Ministro Dias Toffoli, pela Primeira Turma, em 4 de fevereiro de 2014, com publicação em 9 de abril de 2014, reconheceu a constitucionalidade de lei de iniciativa parlamentar do Município do Rio de Janeiro relativa à publicidade de atos e contratos administrativos.
+Na oportunidade, prevaleceu o entendimento de que normas destinadas ao aprimoramento da transparência administrativa concretizam o princípio constitucional da publicidade, não estando submetidas, apenas por essa circunstância, à iniciativa legislativa exclusiva do Chefe do Poder Executivo.
+A jurisprudência foi reafirmada no ARE nº 854.430/SP, de relatoria da Ministra Cármen Lúcia, em decisão divulgada em 23 de novembro de 2015, que manteve a validade de lei de iniciativa parlamentar do Município de Guarulhos, responsável por estabelecer a divulgação de informações relativas às licenças de funcionamento expedidas pela Administração Municipal.
+Mais recentemente, no ARE nº 1.436.429/SP, de relatoria do Ministro André Mendonça, em decisão divulgada em 12 de dezembro de 2023, o Supremo Tribunal Federal reconheceu a constitucionalidade de lei de iniciativa parlamentar do Município de São José do Rio Preto que estabelecia a obrigatoriedade de divulgação de informações sobre estoques e fornecimento de medicamentos nas farmácias públicas municipais.
+Também no RE nº 1.481.861/SP, de relatoria do Ministro Nunes Marques, o Supremo Tribunal Federal reconheceu a validade de lei municipal de iniciativa parlamentar que determinava a divulgação dos nomes, especialidades e horários de atendimento dos profissionais de saúde das unidades públicas.
+Tais precedentes demonstram que o estabelecimento de obrigações legais de publicidade e transparência não configura, por si só, interferência indevida do Poder Legislativo na esfera de atuação do Poder Executivo.
+No caso da presente proposição, não há criação de órgãos públicos, cargos ou funções, alteração do regime jurídico dos servidores, modificação da estrutura administrativa ou determinação acerca das escolhas de gestão e aplicação dos recursos municipais.
+O Projeto de Lei não determina onde, quando ou de que forma o Poder Executivo deverá gastar os royalties.
+Estabelece, tão somente, a obrigação de dar publicidade às receitas arrecadadas e às despesas realizadas, preservando a autonomia administrativa do Executivo quanto aos meios técnicos empregados para o cumprimento da norma.
+Dessa forma, a proposição respeita o princípio da separação dos Poderes, não incorre em vício de iniciativa e se harmoniza com a jurisprudência consolidada do Supremo Tribunal Federal.
+VI – Da fiscalização e do interesse público
+A fiscalização da aplicação dos recursos públicos constitui atribuição constitucional do Poder Legislativo e instrumento fundamental para a prevenção de irregularidades, desperdícios e utilização inadequada do patrimônio público.
+O acesso facilitado às informações permitirá que cidadãos, vereadores, órgãos de controle, entidades da sociedade civil e profissionais da imprensa acompanhem a destinação dos recursos provenientes da exploração do petróleo.
+A transparência não representa obstáculo à Administração Pública. Ao contrário, fortalece a legitimidade dos atos administrativos, contribui para a eficiência da gestão e amplia a confiança da sociedade nas instituições públicas.
+Os royalties constituem patrimônio da população de Niterói, que possui o legítimo direito de conhecer quanto o Município arrecada, quanto economiza, quanto gasta e, sobretudo, onde cada recurso é efetivamente aplicado.
+Diante da relevância da matéria e do interesse público envolvido, solicito aos nobres pares o apoio necessário à aprovação do presente Projeto de Lei.
+Niterói, 25 de novembro de 2026
+DOUGLAS DE SOUZA GOMES
+Vereador do PL

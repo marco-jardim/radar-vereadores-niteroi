@@ -1,0 +1,51 @@
+PROJETO DE LEI Nº _____/2026
+DISPÕE SOBRE O DIREITO À AQUISIÇÃO E À INSTALAÇÃO FACULTATIVA DE VÁLVULAS BLOQUEADORAS DE AR NAS INSTALAÇÕES HIDRÁULICAS DOS IMÓVEIS RESIDENCIAIS, COMERCIAIS E INDUSTRIAIS DO MUNICÍPIO DE NITERÓI E DÁ OUTRAS PROVIDÊNCIAS.
+Art. 1º Fica assegurado aos usuários dos serviços públicos de abastecimento de água e esgotamento sanitário, no âmbito do Município de Niterói, o direito de solicitar, facultativamente, a instalação de válvula bloqueadora de ar na tubulação hidráulica de seus imóveis residenciais, comerciais ou industriais.
+Parágrafo único. Para os efeitos desta Lei, consideram-se usuários dos serviços públicos de abastecimento de água as pessoas físicas ou jurídicas responsáveis pelas unidades consumidoras localizadas no Município de Niterói.
+Art. 2º A aquisição da válvula bloqueadora de ar poderá ser realizada diretamente pelo usuário ou por intermédio da concessionária responsável pelo serviço público de abastecimento de água, observadas as condições estabelecidas nesta Lei.
+Parágrafo único. A aquisição e a instalação do equipamento dependerão de manifestação expressa de interesse do usuário, sendo vedada sua imposição compulsória.
+Art. 3º A válvula bloqueadora de ar deverá ser instalada na tubulação localizada após o hidrômetro, observados os seguintes critérios:
+I - A instalação poderá ser realizada pela concessionária responsável pelo abastecimento de água do imóvel;
+II - Deverá ser preservada, sempre que possível, a padronização existente para instalação dos hidrômetros;
+III - Quando necessária a adequação do padrão de instalação, deverão ser observadas as condições técnicas aplicáveis ao sistema de abastecimento;
+IV - O equipamento deverá ser instalado na tubulação posterior ao hidrômetro, sem interferência no mecanismo de medição do consumo de água;
+V - Quando o equipamento for adquirido diretamente pelo usuário, este deverá comunicar previamente à concessionária o modelo escolhido, para avaliação das condições de instalação;
+VI - Deverá ser preservada a integridade dos lacres de segurança existentes, cabendo à concessionária realizar eventual lacração adicional, quando tecnicamente necessária.
+Art. 4º O usuário interessado na instalação do equipamento deverá formalizar sua solicitação perante a concessionária responsável pelo abastecimento de água, mediante protocolo de atendimento.
+§ 1º A concessionária deverá informar ao usuário as condições de instalação, os custos correspondentes e o prazo previsto para execução do serviço, que não poderá ultrapassar 30 (trinta) dias úteis, contados da formalização da solicitação, desde que atendidas as condições técnicas necessárias.
+§ 2º Os custos de aquisição e instalação do equipamento serão de responsabilidade do usuário que optar por sua utilização, devendo a concessionária informar previamente os respectivos valores e as condições de pagamento.
+§ 3º O valor cobrado pela instalação realizada pela concessionária poderá ser parcelado, observadas as condições aplicáveis aos serviços de instalação de hidrômetros.
+§ 4º Decorrido o prazo previsto no § 1º sem a realização da instalação pela concessionária, o usuário poderá contratar profissional ou empresa tecnicamente habilitada para executar o serviço, observadas as normas técnicas e de segurança aplicáveis.
+§ 5º Na hipótese prevista no § 4º, a concessionária não poderá aplicar multa ou cobrar taxa adicional exclusivamente em razão da contratação de terceiros, ressalvados os serviços efetivamente prestados e os valores regularmente previstos na regulamentação aplicável.
+§ 6º Fica vedado à concessionária retirar, obstruir ou inutilizar a válvula bloqueadora de ar regularmente instalada em conformidade com esta Lei, salvo por motivo técnico devidamente justificado e previamente comunicado ao usuário.
+Art. 5º O protocolo de solicitação de instalação da válvula bloqueadora de ar deverá conter, de forma clara e legível:
+I - Nome do solicitante e endereço completo do imóvel;
+II - Data e horário do atendimento;
+III - Data prevista para execução da instalação;
+IV - Valor informado para instalação do equipamento e respectivas condições de pagamento;
+V - Identificação do atendente responsável;
+VI - Número do protocolo de atendimento.
+Art. 6º Nas novas instalações de hidrômetros realizadas após a entrada em vigor desta Lei, a concessionária deverá informar ao usuário sobre a possibilidade de instalação facultativa da válvula bloqueadora de ar.
+§ 1º A instalação do equipamento dependerá de solicitação expressa do usuário, sendo assegurado o direito de optar pela sua não utilização.
+§ 2º Sempre que tecnicamente possível, as novas instalações de hidrômetros deverão observar padrão que permita a futura instalação do equipamento, sem necessidade de alterações substanciais na estrutura hidráulica existente.
+Art. 7º A concessionária responsável pelo abastecimento de água deverá divulgar aos usuários as disposições desta Lei, mediante informação disponibilizada nas faturas mensais de consumo, em seu sítio eletrônico e nos demais canais oficiais de atendimento.
+Parágrafo único. A divulgação nas faturas deverá ocorrer durante os três primeiros meses subsequentes à entrada em vigor desta Lei.
+Art. 8º Esta Lei entra em vigor 120 (cento e vinte) dias após a data de sua publicação.
+
+FABIANO GONÇALVES
+
+JUSTIFICATIVA
+O presente Projeto de Lei tem por finalidade assegurar aos consumidores dos serviços públicos de abastecimento de água do Município de Niterói o direito de optar pela aquisição e instalação de válvulas bloqueadoras de ar em suas instalações hidráulicas, buscando ampliar a proteção dos usuários e a transparência na prestação desse serviço público essencial.
+A iniciativa fundamenta-se na necessidade de assegurar condições adequadas de prestação dos serviços públicos, em consonância com os princípios da eficiência, segurança, continuidade e proteção dos direitos dos consumidores.
+O Código de Defesa do Consumidor, instituído pela Lei Federal nº 8.078/1990, estabelece, em seu artigo 22, o dever dos órgãos públicos e de suas concessionárias de fornecer serviços adequados, eficientes, seguros e, quanto aos essenciais, contínuos.
+No sistema de abastecimento de água, situações como interrupções temporárias no fornecimento, manutenções das redes, rompimentos de tubulações e oscilações de pressão podem ocasionar a presença de ar nas tubulações.
+Embora os efeitos dessa presença de ar sobre os sistemas de medição dependam das características técnicas da rede, dos hidrômetros e das condições operacionais, é legítima a preocupação dos consumidores quanto à precisão das medições e à correspondência entre os valores cobrados e o consumo efetivamente realizado.
+Nesse contexto, a proposição busca assegurar ao usuário a possibilidade de solicitar a instalação de dispositivo destinado ao bloqueio da passagem de ar, desde que observadas as condições técnicas e de segurança aplicáveis.
+Cumpre destacar que a presente iniciativa não estabelece a instalação obrigatória do equipamento, mas assegura ao consumidor a faculdade de manifestar seu interesse, preservando sua liberdade de escolha.
+A proposta também disciplina procedimentos de solicitação, comunicação, instalação e informação ao usuário, com o objetivo de conferir maior transparência e previsibilidade à relação entre consumidores e concessionária.
+A previsão de instalação posterior ao hidrômetro busca evitar intervenções no mecanismo de medição, preservando a integridade do equipamento e dos respectivos lacres de segurança.
+Além disso, a possibilidade de contratação de profissional ou empresa tecnicamente habilitada, nas hipóteses previstas na proposição, pretende evitar atrasos injustificados na execução do serviço solicitado.
+A matéria insere-se na competência legislativa suplementar do Município para dispor sobre assuntos de interesse local e proteção e defesa do consumidor (art. 30, incisos I e II, c/c art. 24, inciso V, da Constituição Federal), conforme jurisprudência consolidada do Supremo Tribunal Federal sobre o tema.Por fim, o prazo de 120 (cento e vinte) dias para entrada em vigor proporciona período de adaptação aos procedimentos estabelecidos na futura legislação.
+Diante do exposto, considerando a importância da proteção dos consumidores e da transparência na prestação dos serviços públicos essenciais, submetemos o presente Projeto de Lei à apreciação dos nobres pares, solicitando o apoio necessário à sua aprovação.
+
+FABIANO GONÇALVES
