@@ -1,60 +1,60 @@
 {
  "classificacao": {
-  "ia_cache": 2078,
+  "ia_cache": 2097,
   "ia_desligada": false,
-  "ia_novos": 19,
+  "ia_novos": 0,
   "modelo": "deepseek-v4.1-flash",
-  "total": 2097,
+  "total": 2109,
   "versao_prompt": "2026-10-v2"
  },
  "coleta": {
   "anos": {
    "2021": {
-    "atualizados": 1,
+    "atualizados": 2,
     "por_arquivos": 0,
     "por_substitutivos": 7,
-    "segundos": 69,
+    "segundos": 71,
     "total": 448
    },
    "2022": {
-    "atualizados": 0,
-    "por_arquivos": 0,
-    "por_substitutivos": 4,
-    "segundos": 29,
-    "total": 188
-   },
-   "2023": {
     "atualizados": 1,
     "por_arquivos": 0,
     "por_substitutivos": 4,
-    "segundos": 39,
+    "segundos": 31,
+    "total": 188
+   },
+   "2023": {
+    "atualizados": 0,
+    "por_arquivos": 0,
+    "por_substitutivos": 4,
+    "segundos": 44,
     "total": 265
    },
    "2024": {
     "atualizados": 0,
     "por_arquivos": 0,
     "por_substitutivos": 3,
-    "segundos": 38,
+    "segundos": 42,
     "total": 241
    },
    "2025": {
     "atualizados": 0,
     "por_arquivos": 0,
     "por_substitutivos": 5,
-    "segundos": 80,
+    "segundos": 79,
     "total": 506
    },
    "2026": {
-    "atualizados": 41,
+    "atualizados": 38,
     "por_arquivos": 0,
     "por_substitutivos": 3,
-    "segundos": 99,
-    "total": 449
+    "segundos": 86,
+    "total": 461
    }
   },
   "arquivos_adiados": 0,
-  "detalhes_baixados": 69,
-  "em": "2026-11-30T09:33:50+00:00",
+  "detalhes_baixados": 67,
+  "em": "2026-12-07T09:32:39+00:00",
   "falhas": 0,
   "por_arquivos": 0,
   "por_substitutivos": 26,
@@ -62,13 +62,13 @@
  },
  "documentos": {
   "detalhes": {
-   "baixados": 52,
+   "baixados": 33,
    "falhas": 0,
-   "fila": 52,
+   "fila": 33,
    "limite": 1500,
    "pendentes": 0
   },
-  "em": "2026-11-30T10:24:53+00:00",
+  "em": "2026-12-07T10:27:34+00:00",
   "tipos": {
    "indicacao": {
     "2021": {
@@ -137,7 +137,7 @@
      "listado": 7209,
      "preservados": 0,
      "registros": 7209,
-     "segundos": 968,
+     "segundos": 1024,
      "sem_resposta": false,
      "total_ano": 7209
     },
@@ -145,15 +145,15 @@
      "detalhes_baixados": 0,
      "detalhes_falhas": 0,
      "detalhes_pendentes": 0,
-     "esperado": 6577,
+     "esperado": 6864,
      "falhas": 0,
      "gravado": true,
-     "listado": 6577,
+     "listado": 6864,
      "preservados": 0,
-     "registros": 6577,
-     "segundos": 885,
+     "registros": 6864,
+     "segundos": 998,
      "sem_resposta": false,
-     "total_ano": 6577
+     "total_ano": 6864
     }
    },
    "mocao": {
@@ -223,7 +223,7 @@
      "listado": 3512,
      "preservados": 0,
      "registros": 3512,
-     "segundos": 478,
+     "segundos": 483,
      "sem_resposta": false,
      "total_ano": 3512
     },
@@ -231,15 +231,15 @@
      "detalhes_baixados": 0,
      "detalhes_falhas": 0,
      "detalhes_pendentes": 0,
-     "esperado": 4030,
+     "esperado": 4134,
      "falhas": 0,
      "gravado": true,
-     "listado": 4030,
+     "listado": 4134,
      "preservados": 0,
-     "registros": 4030,
-     "segundos": 543,
+     "registros": 4134,
+     "segundos": 582,
      "sem_resposta": false,
-     "total_ano": 4030
+     "total_ano": 4134
     }
    },
    "pdl": {
@@ -309,23 +309,23 @@
      "listado": 315,
      "preservados": 0,
      "registros": 315,
-     "segundos": 51,
+     "segundos": 52,
      "sem_resposta": false,
      "total_ano": 315
     },
     "2026": {
-     "detalhes_baixados": 23,
+     "detalhes_baixados": 19,
      "detalhes_falhas": 0,
      "detalhes_pendentes": 0,
-     "esperado": 291,
+     "esperado": 297,
      "falhas": 0,
      "gravado": true,
-     "listado": 291,
+     "listado": 297,
      "preservados": 0,
-     "registros": 291,
-     "segundos": 42,
+     "registros": 297,
+     "segundos": 48,
      "sem_resposta": false,
-     "total_ano": 291
+     "total_ano": 297
     }
    },
    "requerimento": {
@@ -395,23 +395,23 @@
      "listado": 253,
      "preservados": 0,
      "registros": 253,
-     "segundos": 39,
+     "segundos": 45,
      "sem_resposta": false,
      "total_ano": 253
     },
     "2026": {
-     "detalhes_baixados": 29,
+     "detalhes_baixados": 13,
      "detalhes_falhas": 0,
      "detalhes_pendentes": 0,
-     "esperado": 218,
+     "esperado": 229,
      "falhas": 0,
      "gravado": true,
-     "listado": 218,
+     "listado": 229,
      "preservados": 0,
-     "registros": 218,
-     "segundos": 35,
+     "registros": 229,
+     "segundos": 43,
      "sem_resposta": false,
-     "total_ano": 218
+     "total_ano": 229
     }
    },
    "resolucao": {
@@ -481,23 +481,23 @@
      "listado": 22,
      "preservados": 0,
      "registros": 22,
-     "segundos": 7,
+     "segundos": 8,
      "sem_resposta": false,
      "total_ano": 22
     },
     "2026": {
-     "detalhes_baixados": 0,
+     "detalhes_baixados": 1,
      "detalhes_falhas": 0,
      "detalhes_pendentes": 0,
-     "esperado": 17,
+     "esperado": 18,
      "falhas": 0,
      "gravado": true,
-     "listado": 17,
+     "listado": 18,
      "preservados": 0,
-     "registros": 17,
-     "segundos": 6,
+     "registros": 18,
+     "segundos": 7,
      "sem_resposta": false,
-     "total_ano": 17
+     "total_ano": 18
     }
    }
   }
@@ -571,7 +571,7 @@
     "paginas": 11,
     "preservados": 0,
     "registros": 109,
-    "segundos": 7,
+    "segundos": 6,
     "sem_resposta": false
    },
    "2026": {
@@ -581,11 +581,11 @@
     "detalhes_pendentes": 0,
     "falhas": 0,
     "gravado": true,
-    "listado": 104,
+    "listado": 107,
     "paginas": 11,
     "preservados": 0,
-    "registros": 104,
-    "segundos": 7,
+    "registros": 107,
+    "segundos": 8,
     "sem_resposta": false
    }
   },
@@ -596,6 +596,6 @@
    "limite": 400,
    "pendentes": 0
   },
-  "em": "2026-11-30T10:25:19+00:00"
+  "em": "2026-12-07T10:28:00+00:00"
  }
 }
