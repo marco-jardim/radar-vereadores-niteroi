@@ -1,0 +1,42 @@
+Projeto de Lei Nº     /2026
+
+Altera a Lei nº 2.597, de 30 de setembro de 2008 – Código Tributário do Município de Niterói, para adequar a disciplina da não incidência do Imposto sobre a Transmissão de Bens Imóveis e de Direitos a Eles Relativos – ITBI na integralização de capital social ao art. 156, § 2º, inciso I, da Constituição Federal.
+
+Art. 1º – Esta Lei altera a Lei nº 2.597, de 30 de setembro de 2008 – Código Tributário do Município de Niterói, para dispor sobre a não incidência do Imposto sobre a Transmissão de Bens Imóveis e de Direitos a Eles Relativos – ITBI na transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, prevista no art. 156, § 2º, inciso I, da Constituição Federal.
+Art. 2º – O § 1º do art. 43 da Lei nº 2.597, de 30 de setembro de 2008, passa a vigorar com a seguinte redação:
+“Art. 43. ......................................................................
+§ 1º O Imposto incidirá na hipótese prevista no inciso II deste artigo se a atividade preponderante do adquirente for a compra e venda de bens imóveis ou de direitos relativos a imóveis, a locação de bens imóveis ou o arrendamento mercantil.
+............................................................................................ (NR)”
+Art. 3º – A Lei nº 2.597, de 30 de setembro de 2008, passa a vigorar acrescida do seguinte art. 43-A:
+“Art. 43-A. A não incidência prevista no inciso I do art. 43 desta Lei independe da atividade exercida pela pessoa jurídica adquirente.
+§ 1º O disposto no caput aplica-se a qualquer pessoa jurídica, inclusive à que tenha por objeto a participação no capital de outras sociedades, a administração de bens próprios, a compra e venda ou a locação de imóveis ou o arrendamento mercantil, ainda que constituída para fins de organização patrimonial ou sucessória familiar.
+§ 2º A não incidência não alcança o valor dos bens ou direitos que exceder o limite do capital social a ser integralizado, hipótese em que o Imposto incidirá somente sobre o excedente.
+§ 3º Para os fins do § 2º, considera-se excedente a parcela do valor atribuído ao bem ou direito no instrumento de integralização que não for destinada ao capital social, como a destinada à formação de reserva de capital.
+§ 4º A diferença entre o valor atribuído ao bem ou direito no instrumento de integralização e o valor venal ou de referência adotado pela Administração Tributária não autoriza, por si só, a exigência do Imposto, ressalvado o arbitramento realizado mediante processo regular, nos termos do art. 148 da Lei Federal nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional.
+§ 5º O reconhecimento da não incidência de que trata este artigo não fica sujeito a condição resolutória vinculada à verificação posterior da atividade preponderante do adquirente, nem depende de prova de que o adquirente não exerce atividade imobiliária.
+§ 6º O disposto neste artigo não impede a Administração Tributária de apurar, em processo administrativo regular, a prática de simulação, dolo ou fraude à lei com o objetivo de usufruir indevidamente da não incidência, nem de constituir o crédito tributário correspondente, se comprovada, nos termos do art. 149, inciso VII, da Lei Federal nº 5.172, de 1966.
+§ 7º A simulação, o dolo ou a fraude de que trata o § 6º serão demonstrados com base em elementos concretos do caso, não podendo ser presumidos apenas em razão do objeto social ou da atividade imobiliária do adquirente, nem da finalidade de organização patrimonial ou sucessória da sociedade.
+§ 8º O requerimento de reconhecimento da não incidência será processado na forma da Lei nº 3.368, de 23 de julho de 2018, e do regulamento, assegurados o contraditório e a ampla defesa, e a decisão que o indeferir, no todo ou em parte, indicará expressamente os seus fundamentos de fato e de direito.”
+Art. 4º – O sujeito passivo que tenha recolhido o ITBI na integralização de capital social exclusivamente em razão da atividade preponderante do adquirente poderá requerer a restituição do valor pago, observados os arts. 165 a 169 da Lei Federal nº 5.172, de 1966, e a Lei nº 3.368, de 23 de julho de 2018.
+Parágrafo único – O crédito reconhecido na forma do caput poderá ser compensado com créditos tributários do Município, nos termos do art. 170 da Lei Federal nº 5.172, de 1966, e do regulamento.
+Art. 5º – O disposto nesta Lei aplica-se aos requerimentos e aos processos administrativos pendentes de decisão definitiva na data de sua publicação.
+Art. 6º – Esta Lei entra em vigor na data de sua publicação.
+
+Niterói,       de dezembro de 2026.
+
+______________________________________
+Fabiano Gonçalves
+
+JUSTIFICATIVA
+
+A presente proposta legislativa tem por objetivo adequar o Código Tributário do Município de Niterói (Lei nº 2.597/2008) ao entendimento firmado pelo Supremo Tribunal Federal no Recurso Extraordinário nº 1.495.108/SP (Tema 1.348 da repercussão geral), cujo julgamento foi concluído em 19 de outubro de 2026, com a fixação da seguinte tese:
+“A imunidade tributária do ITBI, prevista no art. 156, § 2º, I, na realização do capital social mediante integralização de bens e valores, é incondicionada e, portanto, indiferente a atividade preponderantemente imobiliária, ressalvada eventual prática de simulação ou fraude à lei com o objetivo de usufruir indevidamente da imunidade tributária em questão.”
+A redação atual do § 1º do art. 43 do Código Tributário Municipal estende a ressalva da atividade preponderante às duas hipóteses dos incisos I e II do artigo — a integralização de capital e as operações de fusão, incorporação, cisão ou extinção de pessoa jurídica. Em consequência, o reconhecimento da não incidência na integralização tem sido deferido sob condição resolutória, com a verificação posterior das receitas da sociedade, conforme o Decreto nº 14.349/2022. Esse modelo deixou de ser compatível com a Constituição, na leitura dada pelo STF.
+O Projeto restringe a ressalva da atividade preponderante às operações societárias do inciso II, como determina o texto constitucional, e acrescenta o art. 43-A ao Código, que: (i) afirma que a não incidência na integralização independe da atividade do adquirente, inclusive para sociedades de participação e de administração de bens próprios constituídas para organização patrimonial e sucessória; (ii) mantém o limite do Tema 796 do STF (RE 796.376/SC), segundo o qual o imposto incide sobre o valor que exceder o capital social a ser integralizado; (iii) afasta a cobrança fundada apenas na diferença entre o valor de integralização e o valor de referência municipal, preservado o arbitramento previsto no art. 148 do Código Tributário Nacional; e (iv) preserva a competência do Fisco para apurar, no caso concreto e com contraditório, eventual simulação ou fraude, como ressalvado na própria tese.
+Quanto à iniciativa, o Supremo Tribunal Federal assentou que a iniciativa de leis em matéria tributária é concorrente entre o Chefe do Poder Executivo e os membros do Poder Legislativo (Tema 682 da repercussão geral, ARE 743.480). O Projeto, por isso, cuida apenas da norma tributária e de garantias do contribuinte: não cria órgãos, não atribui competências a secretarias, não fixa prazos para a Administração nem para a regulamentação, matérias reservadas ao Prefeito pela Lei Orgânica do Município e pelos arts. 61, § 1º, e 84 da Constituição Federal, aplicados por simetria. O procedimento continua regido pela Lei nº 3.368/2018 (Processo Administrativo Tributário) e pelo regulamento.
+O Projeto não institui benefício fiscal: limita-se a adequar a legislação municipal ao alcance de uma imunidade constitucional, tal como definido pelo STF em precedente de observância obrigatória pelos órgãos do Poder Judiciário (art. 927, inciso III, do Código de Processo Civil). Além de conferir segurança jurídica às famílias e empresas que organizam seu patrimônio por meio de sociedades, a medida evita litígios cujo desfecho já é previsível e que hoje expõem o Município a restituições com correção e a honorários de sucumbência.
+Por todas essas razões, contamos com o apoio dos nobres pares para a aprovação deste projeto.
+
+Niterói,       de dezembro de 2026.
+
+Fabiano Gonçalves

@@ -1,0 +1,28 @@
+                    IMPACTO ORÇAMENTÁRIO PROJETO DE LEI SUBISÍDIO TRANSPORTE PÚBLICO
+                                   Processo NIT-[documento omitido]
+
+                                                             Subisídio anual
+                                                                              Subisídio anual
+                                           Subsídio Unitário    máximo
+              Quantidade de Tarifa Técnica                                   máximo proposto           Impacto Anual
+    Ano                                    máximo proposto autorizado atual
+              transações (a)      (b)                                              50%                   (f)=(e)-(d)
+                                           (50%) (c)=(b)-(a)      30%
+                                                                                (e)=(c)*(a)
+                                                             (d)=(b)*0,3*(a)
+       2027       83.199.326          6,12             3,06   152.753.963,03   254.589.938,39           101.835.975,35
+
+       2028        82.135.651           6,44               3,22      158.686.078,32   264.476.797,20    105.790.718,88
+
+       2029        81.271.415           6,70               3,35      163.355.544,94   272.259.241,57    108.903.696,63
+
+Premissas:
+1. Considerando o subsídio máximo de 50% da tarifa técnica, conforme art. 2°, § 4° da minuta de projeto de lei
+(00452309).
+2. Considerando as tarifas técnicas informadas no documento (00538828).
+3. Para estimativa da demanda foi considerada a elasticidade preço da demanda de -0,4, conforme documento
+(00538828).
+4. Para fins de estimativa de impacto orçamentário foi considerado o subsídio máximo autorizado na minuta de projeto
+de lei.
+
+                                                     Página 1 de 1

@@ -1,0 +1,139 @@
+                  ESTIMATIVA DE IMPACTO ORÇAMENTÁRIO-FINANCEIRO
+     Projeto Substitutivo ao Projeto de Lei nº 235/2025 | TFVS | Exercícios de 2027 a 2029
+
+1. Objeto e delimitação do benefício
+       O presente demonstrativo subsidia o Projeto Substitutivo ao Projeto de Lei nº
+235/2025, de autoria do Vereador Rodrigo Flach Farah, que propõe desoneração escalonada
+da Taxa de Fiscalização e Vigilância Sanitária (TFVS) EXCLUSIVAMENTE QUANTO À
+REVALIDAÇÃO ANUAL da Licença Sanitária Municipal e do Termo de Assentimento Sanitário
+Municipal. O benefício não dispensa o licenciamento inicial, não interfere na emissão
+inaugural dos documentos e não cria nem restabelece cobrança inicial que não encontre
+previsão legal vigente.
+       A redução é de 50% no exercício de 2027, 75% no de 2028 e 100% (isenção) entre
+2029 e 2031, nos limites previstos no substitutivo. Continuam aplicáveis os requisitos de
+regularização, vistoria, inspeção e fiscalização sanitária.
+         O universo material alcança as atividades selecionadas na alínea “a” do inciso II
+(referência A50) e na alínea “g” do inciso III (referência A30) do art. 178-D da Lei Municipal
+nº 2.597/2008, além das hipóteses cabíveis de Termo de Assentimento Sanitário,
+classificado no inciso IV, alínea “c” (referência A10). A referência aos incisos não representa
+extensão do benefício a todas as atividades neles previstas.
+
+2. Fontes oficiais e arrecadação histórica
+        O Requerimento nº 105/2025 deu origem ao Processo Administrativo Municipal nº
+9900161715/2025. A Secretaria Municipal de Fazenda apresentou os relatórios de receitas
+da TFVS por inciso do art. 178-D, para os exercícios de 2022, 2023 e 2024, mas informou não
+dispor de segregação da receita por alínea ou atividade individual. A Coordenação de Taxas,
+Contribuições e Receitas Diversas esclareceu, em despacho de 2 de setembro de 2025, que
+os valores arrecadados nesses exercícios correspondem às cobranças anuais posteriores ao
+início das atividades, segundo o regime de lançamento vigente.
+
+     Exercíci
+              Inciso II (A50)        Inciso III (A30)     Soma II + III       TFVS total
+     o
+                 R$                  R$                   R$
+     2022                                                                     R$ 4.164.811,32
+                 1.648.781,74        1.718.136,96         3.366.918,70
+                 R$                  R$                   R$
+     2023                                                                     R$ 4.584.631,23
+                 1.870.913,21        1.905.441,36         3.776.354,57
+
+      Exercíci
+               Inciso II (A50)       Inciso III (A30)     Soma II + III       TFVS total
+                 R$                  R$                   R$
+      2024                                                                    R$ 4.903.207,65
+                 2.037.386,27        2.018.867,14         4.056.253,41
+
+Fonte: sistema e-Cidade, relatórios anexados às peças do PA nº 9900161715/2025 (pp. 12–14 do PDF
+encaminhado pela Prefeitura). Os valores acima são arrecadação efetiva dos GRUPOS INTEIROS; não são a
+receita da alínea II-a nem da alínea III-g individualmente.
+
+        Quanto ao Termo de Assentimento Sanitário, a COTRD informou que não houve
+solicitação de lançamento nem arrecadação nos exercícios de 2022 a 2024. Esse histórico
+nulo não assegura ausência de impacto futuro: a eventual receita relativa a assentimentos
+revalidados após 2024 depende de apuração própria. O DEVIC apresentou números de
+processos de renovação de licença (1.495 em 2023 e 4.060 em 2024), insuficientes para
+identificar o valor arrecadado pelos setores selecionados.
+
+3. Método de cálculo e alcance da estimativa
+       Como a Fazenda não discrimina a arrecadação das alíneas efetivamente beneficiadas,
+adota-se cenário de referência superabrangente sobre a soma dos incisos II e III. Esse cenário
+contabiliza também farmácias, laboratórios, serviços médicos e outras atividades NÃO
+abrangidas pelo projeto. Não se trata da renúncia real calculada a partir do cadastro de
+contribuintes.
+        A taxa anual de crescimento é obtida pela média geométrica da série de arrecadação
+dos incisos II e III entre 2022 e 2024: g = [(R$ 4.056.253,41 ÷ R$ 3.366.918,70)^(1/2) – 1] =
+9,7605374% ao ano. Para cada exercício t, a receita teórica de referência é B(t) = R$
+4.056.253,41 × (1 + g)^(t – 2024). O efeito financeiro do desconto, nesse cenário, é D(t) ×
+B(t), onde D(t) vale 50%, 75% ou 100%, segundo o ano.
+      A extrapolação não utiliza arrecadação realizada em 2025/2026, ainda não
+comprovada no processo. Pressupõe apenas continuidade do ritmo histórico para construir
+um parâmetro ilustrativo. Não avalia alterações no número de estabelecimentos, créditos
+não pagos, classificação dos contribuintes nem eventuais efeitos comportamentais.
+
+4. Projeção trienal — exercício inicial e dois subsequentes
+     Exercício      Base II + III projetada       Benefício       Renúncia teórica
+     2027           R$ 5.363.691,04               50%             R$ 2.681.845,52
+     2028           R$ 5.887.216,11               75%             R$ 4.415.412,08
+     2029           R$ 6.461.840,04               100%            R$ 6.461.840,04
+     TOTAL          —                             —               R$ 13.559.097,64
+
+       Os valores da última coluna somente seriam realizados se a totalidade dos
+contribuintes dos incisos II e III fosse beneficiada — hipótese incompatível com a delimitação
+real do substitutivo. Devem ser lidos como cenário amplo de sensibilidade, não como
+projeção fiscal oficial nem como teto jurídico absoluto do benefício.
+
+5. Projeção complementar para o período integral do benefício
+                           Base II + III
+     Exercício                                      Benefício       Renúncia teórica
+                           projetada
+     2030                  R$ 7.092.550,35          100%            R$ 7.092.550,35
+     2031                  R$ 7.784.821,38          100%            R$ 7.784.821,38
+     TOTAL 2027–
+                           —                        —               R$ 28.436.469,37
+     2031
+
+       A projeção de 2030–2031 é complementar: o art. 14 da LRF exige, no mínimo, o
+exercício inicial e os dois subsequentes, mas a análise do período de vigência reforça a
+transparência da proposta. A isenção futura relativa ao assentimento sanitário não está
+quantificada neste quadro.
+
+6. Lacunas para quantificação da renúncia efetiva
+         A quantificação individualizada exigiria, ao menos, a apuração das parcelas s(II-a) e
+s(III-g) da receita dos respectivos incisos, por inscrição/contribuinte, atividade e exercício,
+além da receita de assentimento vinculada às atividades beneficiadas. Para
+estabelecimentos com várias atividades deve ser examinada a regra do parágrafo único do
+art. 178-D (maior referência aplicável), inclusive situações sujeitas à referência A100 do
+inciso I, que não integram a base usada neste cenário. Por isso, o demonstrativo II + III não
+pode ser descrito como limite superior absoluto de toda e qualquer hipótese de benefício.
+       O cálculo apurado para os efetivos beneficiários deverá observar: Renúncia(t) = D(t)
+× [arrecadação projetada das atividades II-a + arrecadação projetada das atividades III-g +
+parcela elegível do assentimento sanitário], com as exclusões e regras de enquadramento
+definidas no substitutivo. Não há dados oficiais suficientes, neste momento, para atribuir
+valores a essas parcelas.
+
+7. Adequação fiscal e providências indispensáveis
+         Nos termos do art. 14 da Lei Complementar nº 101/2000, com a redação da Lei
+Complementar nº 224/2025, a concessão do benefício exige estimativa de impacto no ano
+inicial e nos dois seguintes, conformidade com a LDO e, alternativamente, demonstração de
+que a renúncia foi considerada na previsão de receita sem afetar as metas fiscais, ou
+apresentação e implementação das medidas de compensação legalmente cabíveis. O art. 44
+da Lei Municipal nº 4.157/2026 (LDO 2027) condiciona a aprovação de isenções e benefícios
+tributários ao atendimento do art. 14 da LRF.
+        Além disso, o art. 14-A da LRF, aplicável ao benefício tributário de pessoas jurídicas,
+demanda estimativa de beneficiários, vigência limitada, metas de desempenho objetivas e
+quantificáveis, eventual análise territorial e mecanismos de transparência, monitoramento
+e avaliação. O limite temporal de 2027 a 2031 não dispensa os demais requisitos.
+
+8. Conclusão
+       Com fundamento nos demonstrativos oficiais disponíveis, o cenário amplo
+recalculado para os incisos II e III alcança R$ 2.681.845,52 em 2027, R$ 4.415.412,08 em
+2028 e R$ 6.461.840,04 em 2029, perfazendo R$ 13.559.097,64 no triênio. Os novos valores
+NÃO correspondem à renúncia efetiva das alíneas II-a e III-g, cuja identificação ainda
+depende de dados da Fazenda.
+       Conclui-se que o presente documento oferece referência quantitativa preliminar
+para instrução e debate legislativo, como prova de cumprimento do art. 14 da LRF ou do art.
+14-A.
+
+                                                                 Niterói, 14 de dezembro de 2026.
+
+                                        Rodrigo Flach Farah

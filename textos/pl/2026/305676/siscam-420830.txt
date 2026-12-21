@@ -1,0 +1,68 @@
+              ESTIMATIVA DE IMPACTO ORÇAMENTÁRIO - MEMÓRIA DE CÁLCULO
+
+  Criação de um cargo de Secretário Municipal na estrutura administrativa do Gabinete de
+                 Gestão Integrada Municipal de Niterói (GGIM-Niterói).
+            Rubricas                     2027                   2028                      2029
+Impacto                                   352.709,26              368.552,29               383.321,35
+Encargos                                   70.541,85               73.710,46                76.664,27
+Total                                     423.251,11              442.262,75               459.985,62
+
+                                                   2027
+              Mês                     Vencimento              Encargos                  TOTAL
+             janeiro                         25.601,93               5.120,39                30.722,32
+           fevereiro                         25.601,93               5.120,39                30.722,32
+              março                          25.601,93               5.120,39                30.722,32
+               abril                         25.601,93               5.120,39                30.722,32
+               maio                          25.601,93               5.120,39                30.722,32
+              junho                          26.963,95               5.392,79                32.356,74
+              julho                          26.963,95               5.392,79                32.356,74
+             agosto                          26.963,95               5.392,79                32.356,74
+           setembro                          26.963,95               5.392,79                32.356,74
+            outubro                          26.963,95               5.392,79                32.356,74
+           novembro                          26.963,95               5.392,79                32.356,74
+           dezembro                          26.963,95               5.392,79                32.356,74
+         SUBTOTAL                           316.757,32              63.351,46   -
+     13º Salário+1/3 Férias                  35.951,94               7.190,39                43.142,32
+            TOTAL                           352.709,26              70.541,85               423.251,11
+
+                                                   2028
+               Mês                    Vencimento              Encargos                  TOTAL
+             janeiro                         26.963,95               5.392,79               32.356,74
+           fevereiro                         26.963,95               5.392,79               32.356,74
+              março                          26.963,95               5.392,79               32.356,74
+               abril                         26.963,95               5.392,79               32.356,74
+               maio                          26.963,95               5.392,79               32.356,74
+              junho                          28.047,90               5.609,58               33.657,48
+              julho                          28.047,90               5.609,58               33.657,48
+             agosto                          28.047,90               5.609,58               33.657,48
+           setembro                          28.047,90               5.609,58               33.657,48
+            outubro                          28.047,90               5.609,58               33.657,48
+           novembro                          28.047,90               5.609,58               33.657,48
+           dezembro                          28.047,90               5.609,58               33.657,48
+         SUBTOTAL                           331.155,09              66.231,02   -
+     13º Salário+1/3 Férias                  37.397,20               7.479,44                44.876,65
+            TOTAL                           368.552,29              73.710,46               442.262,75
+
+                                                   2029
+               Mês                    Vencimento              Encargos                  TOTAL
+             janeiro                         28.047,90               5.609,58               33.657,48
+           fevereiro                         28.047,90               5.609,58               33.657,48
+              março                          28.047,90               5.609,58               33.657,48
+               abril                         28.047,90               5.609,58               33.657,48
+               maio                          28.047,90               5.609,58               33.657,48
+              junho                          29.169,82               5.833,96               35.003,78
+              julho                          29.169,82               5.833,96               35.003,78
+             agosto                          29.169,82               5.833,96               35.003,78
+           setembro                          29.169,82               5.833,96               35.003,78
+            outubro                          29.169,82               5.833,96               35.003,78
+           novembro                          29.169,82               5.833,96               35.003,78
+           dezembro                          29.169,82               5.833,96               35.003,78
+         SUBTOTAL                           344.428,26              68.885,65   -
+     13º Salário+1/3 Férias                  38.893,09               7.778,62                46.671,71
+            TOTAL                           383.321,35              76.664,27               459.985,62
+
+      Referências Mensais
+                                   JUN/2026 A MAI/27      JUN/2027 A MAI/28         JUN/2028 A MAI/29
+            Despesa
+      Correção Monetária*               5,32%                  4,02%                     4,00%
+*Boletim Focus do dia 11/12/2026
